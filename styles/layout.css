@@ -1,0 +1,203 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Sawarabi+Gothic&display=swap'); 
+
+body {
+    font-size: 100%;
+    } 
+  /*OK*/
+  * { margin: 0;
+  }
+  * {box-sizing: border-box;
+  }
+    main { 
+      background-color: rgb(7, 7, 17); 
+      height: auto; 
+      max-width: 90%; /*OK*/
+      margin: 0 auto; 
+  }
+  /*main selkeä, perusmääreet kunnossa*/
+    header {
+      max-width: 100%;
+      height: 10%; /*korjasin videon mukaan*/
+      background-color: rgb(7, 7, 17); 
+      color: antiquewhite; 
+      text-align: center; 
+      font-size: 300%; 
+      letter-spacing: 0.2em;
+      padding-top: 1em; 
+      font-family: 'Cinzel';  /*muutin fontin iskevämmäksi*/
+      font-weight: 600;  /*lisäsin volyymiä*/
+      text-shadow: 2px 2px orange; /*hienovarainen mutta erottuva tehosteväri*/
+    }
+    /*header OK*/
+    .note {
+      font-size: auto;
+      color:yellow;
+  }
+    /*navbar alkaa*/
+    nav, footer {
+      max-width: 100%;
+      margin: 0;
+      height: auto;
+      padding: 0;
+      text-align: center;
+      list-style: none;
+      background-color: rgb(66, 66, 70);
+      color: #F7F5EE;
+      clear: both; /*nämä OK*/
+      font-family: 'Sawarabi Gothic';
+  }
+  /*nämä kunnossa, toimiva rakenne. En saanut hampurilaisvalikkoa näkymään toivotusti joten jätin näin*/
+    nav ul {
+      display: block;
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+  }             /*ok*/
+    nav li {
+      display: inline-block;
+      text-align: center;
+  }            /*ok*/
+    nav li a {
+      display: block;
+      padding: 0.19em 1.5em;
+      text-decoration: none;
+      text-align: center;
+      color:#F7F5EE
+  }                      
+    nav li a:hover {
+      color: yellow;
+      text-align: center;
+      background-color:#575757;
+      margin: 0;
+      border: 0;
+      height: 100%; 
+   
+      text-decoration-line: underline; 
+      text-decoration-color: yellow;
+  }   
+    .active {
+      color: yellow;
+      text-align: center;
+      background-color: #575757;
+      margin: 0;
+      border: 0;
+  }
+  /*navbar päättyy. Muutin hoveeratun linkin alle keltaisen tehostealleviivauksen*/
+
+/*sisältö alkaa*/
+    section {
+      background-color: rgba(33, 33, 37, 0.952); /*OK*/
+      width: 100%; /*OK*/
+      height: 100%; 
+      font-size: 100%;
+      overflow: auto;
+      font-family: 'Sawarabi Gothic';
+  }
+    article {
+      background-color: rgb(66, 66, 70);  /*siisti puhdas selkeä väri,tasapaino jakajille*/
+      border: 2px solid white; /*OK*/
+      margin: 2.5em 1.875em; 
+      border-radius: 6px;
+      padding: 0.5em;
+      box-shadow: 2px 2px yellow;
+  }
+    aside {           /*esittelyosan aside elementin määrittelyt kuvaa lukuunottamatta, se tehty inlinena*/
+      display: block;
+      width: 10%;
+      height: auto;
+      float: left;
+      padding: 0.4em;
+      margin-right:1em;
+  }
+    img {       /*tämä määrittely koskee kuvagallerian kuvia*/
+      height: 15%;
+      width: 15%;
+      margin: 0.2em;
+  }
+    #header_middle1, #header_middle2, #header_middle3 {   /*sisältöjen väliin rytmittämään sivua, linkitykset näihin*/
+      max-width: 100%;
+      background-color: yellow; 
+      letter-spacing: 0.5em;
+      padding-top: 0.1em; 
+      font-weight: bolder;
+  }
+    h1 {
+      color: yellow;
+      font-size: large;
+      letter-spacing: 0.15em;
+      padding: 0.2em; /*otsikoinnit sisältöihin*/
+      text-align: center;
+  }
+    p {
+      color: antiquewhite; /*tyylittelyä*/
+      padding: 0.3em;
+  }
+    ul {
+      color:antiquewhite;         /*tämä vaati nämä lisämäärittelyt erikseen*/
+      font-family: 'Sawarabi Gothic';
+      padding-left: 0.6em;
+      text-align:center
+  }
+    .content_left {
+      width: 45%; /*Hyvä koko*/
+      background-color: rgb(66, 66, 70);
+      border: 2px solid white; /*OK*/
+      margin: 2em 1.875em; /*OK*/
+      border-radius: 6px; /*OK*/
+      float:left; /*OK*/
+      height: auto; /*OK*/
+      padding: 0.5em; /*OK*/
+      box-shadow: 2px 2px yellow;
+  }  
+    .content_right {
+      width: 45%; /*MUUTIN 38->30*/
+      background-color: rgb(66, 66, 70); /*OK*/
+      border: 2px solid white; /*OK*/
+      margin: 2em 1.875em; /*esimerkkiä isompi, tehty 30px mukaan*/
+      border-radius: 6px; /*OK*/
+      float: right; /*OK*/
+      height: auto;
+      overflow: hidden;
+      padding: 0.5em; /*ok*/
+      box-shadow: 2px 2px yellow;
+  }
+    .content {
+      width: auto;
+      background-color: rgb(66, 66, 70); /*OK*/
+      border: 2px solid white; /*OK*/
+      margin: 2em 1.875em; /*OK*/
+      border-radius: 6px; /*OK*/
+      clear: both; /*OK*/
+      height: auto;
+      overflow: hidden;
+      padding: 0.5em; /*ok*/
+      text-align: center;
+      box-shadow: 2px 2px yellow;
+  } 
+    
+  @media only screen and (max-width: 600px) { /*näiden kaarien väliin pienemmän näytön määrittelyt*/
+    body {
+      background-color: dimgrey;
+    }
+    .content_left, .content_right, .content { /*keskitykset kuntoon, samoin tekstit*/
+      clear: both;
+      float: none;
+      text-align: center;
+      width: auto;     /*tilaa reunuksille*/
+      overflow: auto;
+    }
+    ul {
+      padding-left: 0.5em; /*keskitys*/
+    }
+    #profiilikuva {
+      display: none;  /*profiilikuvan piilotus, ei toimi pienemmällä näytöllä.*/
+    }
+    h1 {
+      text-align: center;
+    }
+  }
+
+  /*sisältö päättyy*/
+  /*kiitos seurasta ja näkemiin*/
+
